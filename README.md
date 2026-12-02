@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="Hi, I'm Eric Chen! AI | Bioinformatics | Data Analysis" />
+  <img src="header.svg" width="100%" alt="Hi, I'm Eric Chen! AI | Bioinformatics | Data Analysis" />
 </div>
 
 ## About
