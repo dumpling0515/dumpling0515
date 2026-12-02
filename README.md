@@ -36,7 +36,7 @@ Filterable projects, click-to-open details, and a network that reacts to your cu
 <div align="center">
 
 <a href="https://github.com/dumpling0515"><img src="https://img.shields.io/badge/GitHub-0A1020?style=for-the-badge&logo=github&logoColor=38BDF8&color=1E3A5F" alt="GitHub" /></a>
-<a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/"><img src="https://img.shields.io/badge/Instagram-0A1020?style=for-the-badge&logo=instagram&logoColor=38BDF8&color=1E3A5F" alt="Instagram" /></a>
+<a href="https://www.instagram.com/eric_chen05/"><img src="https://img.shields.io/badge/Instagram-0A1020?style=for-the-badge&logo=instagram&logoColor=38BDF8&color=1E3A5F" alt="Instagram" /></a>
 
 <br />
 
