@@ -1,14 +1,16 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=28&pause=1600&color=56C78A&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Eric+Chen;AI+%C2%B7+Bioinformatics+%C2%B7+Data+Analysis" alt="Hi, I'm Eric Chen — exploring AI, bioinformatics, and data analysis" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=32&duration=900&pause=5000&color=56C78A&center=true&vCenter=true&repeat=false&width=650&lines=Hi%2C+I'm+Eric+Chen!" alt="Hi, I'm Eric Chen!" />
 
-*Curious about intelligent systems, biological data, and the ideas that connect them.*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=700&pause=5000&color=56C78A&center=true&vCenter=true&repeat=false&width=650&lines=AI+%7C+Bioinformatics+%7C+Data+Analysis" alt="AI · Bioinformatics · Data Analysis" />
 
 </div>
 
 ## About me
 
-I'm Eric Chen, exploring **AI**, **bioinformatics**, and **data analysis**. I enjoy building practical projects at the intersection of machine learning and scientific problem-solving.
+**CAPS minor in CS @ UBC**
+
+I'm exploring AI, bioinformatics, and data analysis through practical projects.
 
 ## Featured projects
 
@@ -32,6 +34,19 @@ I'm Eric Chen, exploring **AI**, **bioinformatics**, and **data analysis**. I en
   </tr>
 </table>
 
+## Languages & tools
+
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="48" alt="Python" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="48" alt="PyTorch" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="48" alt="TypeScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="48" alt="Java" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="48" alt="AI and data tools" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="48" alt="GitHub" />
+
+</div>
+
 ## GitHub at a glance
 
 <div align="center">
@@ -41,18 +56,6 @@ I'm Eric Chen, exploring **AI**, **bioinformatics**, and **data analysis**. I en
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=dumpling0515&bg_color=F4FAF7&color=40534A&line=56C78A&point=287A56&area=true&hide_border=true&radius=16" alt="GitHub contribution activity graph" />
-</div>
-
-## Tools I use
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-F4FAF7?style=for-the-badge&logo=python&logoColor=287A56" alt="Python" />
-<img src="https://img.shields.io/badge/PyTorch-F4FAF7?style=for-the-badge&logo=pytorch&logoColor=287A56" alt="PyTorch" />
-<img src="https://img.shields.io/badge/TypeScript-F4FAF7?style=for-the-badge&logo=typescript&logoColor=287A56" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Java-F4FAF7?style=for-the-badge&logo=openjdk&logoColor=287A56" alt="Java" />
-<img src="https://img.shields.io/badge/AI-F4FAF7?style=for-the-badge&logo=probot&logoColor=287A56" alt="AI" />
-
 </div>
 
 ## Find me
