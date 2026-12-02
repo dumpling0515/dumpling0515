@@ -31,11 +31,6 @@ Filterable projects, click-to-open details, and a network that reacts to your cu
 
 </div>
 
-## Recent activity
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
 ## Contact
 
 <div align="center">
