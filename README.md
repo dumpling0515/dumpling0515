@@ -41,6 +41,18 @@
 
 </div>
 
+## Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+## GitHub at a glance
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dumpling0515&show_icons=true&include_all_commits=true&border_radius=12&border_color=1E3A5F&bg_color=0A1020&title_color=38BDF8&icon_color=3B82F6&text_color=9FB3C8&cache_seconds=86400" alt="GitHub stats for dumpling0515" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dumpling0515&layout=compact&langs_count=6&border_radius=12&border_color=1E3A5F&bg_color=0A1020&title_color=38BDF8&text_color=9FB3C8&cache_seconds=86400" alt="Most used languages" />
+</div>
+
 ## Contact
 
 <div align="center">
