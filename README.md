@@ -16,8 +16,8 @@
 Filterable projects, click-to-open details, and a network that reacts to your cursor.
 
 - [TRIGE](https://github.com/dumpling0515/trige) · explainable chest X-ray analysis ([demo](https://trige-demo.streamlit.app/))
-- [AML RNA-seq](https://github.com/dumpling0515/aml-rnaseq) · RNA sequencing and acute myeloid leukemia
-- [StudySphere](https://github.com/dumpling0515/studysphere) · educational landing page
+- [AML RNA-seq](https://github.com/dumpling0515/aml-rnaseq) · RNA sequencing for acute myeloid leukemia
+- [recapp](https://github.com/JoelMRenaud/recapp) · Automated pre-meeting client briefings
 
 ## Stack
 
