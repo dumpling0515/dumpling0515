@@ -1,16 +1,11 @@
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=32&duration=900&pause=5000&color=56C78A&center=true&vCenter=true&repeat=false&width=650&lines=Hi%2C+I'm+Eric+Chen!" alt="Hi, I'm Eric Chen!" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=700&pause=5000&color=56C78A&center=true&vCenter=true&repeat=false&width=650&lines=AI+%7C+Bioinformatics+%7C+Data+Analysis" alt="AI · Bioinformatics · Data Analysis" />
-
+  <img src="assets/header.svg" width="100%" alt="Hi, I'm Eric Chen! AI | Bioinformatics | Data Analysis" />
 </div>
 
-## About me
+## About
 
-**CAPS minor in CS @ UBC**
-
-I'm exploring AI, bioinformatics, and data analysis through practical projects.
+- CAPS minor in CS @ UBC
+- Exploring AI, bioinformatics, and data analysis through practical projects.
 
 ## Featured projects
 
@@ -18,55 +13,50 @@ I'm exploring AI, bioinformatics, and data analysis through practical projects.
   <tr>
     <td width="33%" valign="top">
       <h3 align="center">TRIGE</h3>
-      <p align="center">An explainable medical-imaging research prototype for chest X-ray analysis.</p>
-      <p align="center"><a href="https://github.com/dumpling0515/trige">Explore the repo</a> · <a href="https://trige-demo.streamlit.app/">Live demo</a></p>
+      <p align="center">Explainable medical-imaging research prototype for chest X-ray analysis.</p>
+      <p align="center"><a href="https://github.com/dumpling0515/trige">Repo</a> · <a href="https://trige-demo.streamlit.app/">Live demo</a></p>
     </td>
     <td width="33%" valign="top">
       <h3 align="center">StudySphere</h3>
-      <p align="center">A lightweight educational landing page with a clean, curriculum-focused design.</p>
-      <p align="center"><a href="https://github.com/dumpling0515/studysphere">Explore the repo</a></p>
+      <p align="center">Lightweight educational landing page with a clean, curriculum-focused design.</p>
+      <p align="center"><a href="https://github.com/dumpling0515/studysphere">Repo</a></p>
     </td>
     <td width="33%" valign="top">
       <h3 align="center">AML RNA-seq</h3>
-      <p align="center">A bioinformatics project centered on RNA sequencing and acute myeloid leukemia.</p>
-      <p align="center"><a href="https://github.com/dumpling0515/aml-rnaseq">Explore the repo</a></p>
+      <p align="center">Bioinformatics project on RNA sequencing and acute myeloid leukemia.</p>
+      <p align="center"><a href="https://github.com/dumpling0515/aml-rnaseq">Repo</a></p>
     </td>
   </tr>
 </table>
 
-## Languages & tools
+## Stack
 
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="48" alt="Python" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="48" alt="PyTorch" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="48" alt="TypeScript" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="48" alt="Java" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="48" alt="AI and data tools" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="48" alt="GitHub" />
+![Python](https://img.shields.io/badge/Python-0A1020?style=for-the-badge&logo=python&logoColor=38BDF8&labelColor=0A1020&color=1E3A5F)
+![PyTorch](https://img.shields.io/badge/PyTorch-0A1020?style=for-the-badge&logo=pytorch&logoColor=38BDF8&labelColor=0A1020&color=1E3A5F)
+![TypeScript](https://img.shields.io/badge/TypeScript-0A1020?style=for-the-badge&logo=typescript&logoColor=38BDF8&labelColor=0A1020&color=1E3A5F)
+![Java](https://img.shields.io/badge/Java-0A1020?style=for-the-badge&logo=openjdk&logoColor=38BDF8&labelColor=0A1020&color=1E3A5F)
+![Anaconda](https://img.shields.io/badge/Anaconda-0A1020?style=for-the-badge&logo=anaconda&logoColor=38BDF8&labelColor=0A1020&color=1E3A5F)
 
 </div>
 
 ## GitHub at a glance
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dumpling0515&show_icons=true&hide_border=true&border_radius=18&bg_color=F4FAF7&title_color=287A56&icon_color=56C78A&text_color=40534A&include_all_commits=true" alt="GitHub profile statistics for dumpling0515" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dumpling0515&layout=compact&hide_border=true&border_radius=18&bg_color=F4FAF7&title_color=287A56&text_color=40534A" alt="Most-used programming languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dumpling0515&show_icons=true&include_all_commits=true&border_radius=12&border_color=1E3A5F&bg_color=0A1020&title_color=38BDF8&icon_color=3B82F6&text_color=9FB3C8&cache_seconds=86400" alt="GitHub stats for dumpling0515" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dumpling0515&layout=compact&langs_count=6&border_radius=12&border_color=1E3A5F&bg_color=0A1020&title_color=38BDF8&text_color=9FB3C8&cache_seconds=86400" alt="Most used languages" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dumpling0515&bg_color=F4FAF7&color=40534A&line=56C78A&point=287A56&area=true&hide_border=true&radius=16" alt="GitHub contribution activity graph" />
-</div>
-
-## Find me
+## Contact
 
 <div align="center">
 
-<a href="https://github.com/dumpling0515"><img src="https://img.shields.io/badge/GitHub-F4FAF7?style=for-the-badge&logo=github&logoColor=287A56" alt="GitHub" /></a>
-<a href="https://www.instagram.com/direct/t/17846671376862990/"><img src="https://img.shields.io/badge/Instagram-F4FAF7?style=for-the-badge&logo=instagram&logoColor=287A56" alt="Instagram" /></a>
+<a href="https://github.com/dumpling0515"><img src="https://img.shields.io/badge/GitHub-0A1020?style=for-the-badge&logo=github&logoColor=38BDF8&color=1E3A5F" alt="GitHub" /></a>
+<a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/"><img src="https://img.shields.io/badge/Instagram-0A1020?style=for-the-badge&logo=instagram&logoColor=38BDF8&color=1E3A5F" alt="Instagram" /></a>
 
 <br />
 
-<img src="https://komarev.com/ghpvc/?username=dumpling0515&color=56c78a&style=flat" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=dumpling0515&label=views&color=3b82f6&style=flat-square" alt="Profile views" />
 
 </div>
