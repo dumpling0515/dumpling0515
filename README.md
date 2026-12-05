@@ -24,10 +24,8 @@ Filterable projects, click-to-open details, and a network that reacts to your cu
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-0A1020?style=for-the-badge&logo=python&logoColor=38BDF8&labelColor=0A1020&color=1E3A5F)
-![PyTorch](https://img.shields.io/badge/PyTorch-0A1020?style=for-the-badge&logo=pytorch&logoColor=38BDF8&labelColor=0A1020&color=1E3A5F)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0A1020?style=for-the-badge&logo=typescript&logoColor=38BDF8&labelColor=0A1020&color=1E3A5F)
 ![Java](https://img.shields.io/badge/Java-0A1020?style=for-the-badge&logo=openjdk&logoColor=38BDF8&labelColor=0A1020&color=1E3A5F)
-![Anaconda](https://img.shields.io/badge/Anaconda-0A1020?style=for-the-badge&logo=anaconda&logoColor=38BDF8&labelColor=0A1020&color=1E3A5F)
 
 </div>
 
