@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+  <title id="title">Eric Chen — AI, Bioinformatics, Data Analysis</title>
+  <desc id="desc">Minimal editorial banner in warm ivory and forest green, with a conceptual molecular network.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#25483e" stroke-opacity=".10" stroke-width=".75"/></pattern>
+    <clipPath id="art"><rect x="690" y="58" width="264" height="212"/></clipPath>
+  </defs>
+  <rect width="1000" height="330" fill="#f5f3eb"/>
+  <g fill="#24463d" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2.4">
+    <text x="46" y="36">PERSONAL INDEX / 01</text>
+    <text x="954" y="36" text-anchor="end">VANCOUVER, BC</text>
+  </g>
+  <path d="M46 50H954M46 284H954" stroke="#a9b4a8" stroke-width="1"/>
+  <text x="43" y="164" fill="#183a30" font-family="Georgia, 'Times New Roman',serif" font-size="91" letter-spacing="-4">Eric Chen<tspan fill="#6f947d">.</tspan></text>
+  <text x="49" y="206" fill="#38594d" font-family="Arial,Helvetica,sans-serif" font-size="19" letter-spacing=".4">AI / Bioinformatics / Data Analysis</text>
+  <g fill="#58695e" font-family="Arial,Helvetica,sans-serif" font-size="13">
+    <text x="49" y="245">University of British Columbia</text>
+    <text x="49" y="264">CAPS · Minor in Computer Science</text>
+  </g>
+  <g clip-path="url(#art)">
+    <rect x="690" y="58" width="264" height="212" fill="url(#grid)"/>
+    <g stroke="#527463" stroke-width="1" fill="none">
+      <circle cx="822" cy="164" r="77" stroke-dasharray="2 5"/>
+      <circle cx="822" cy="164" r="49" opacity=".45"/>
+      <path d="M707 217L743 172L764 201L790 139L822 164L852 112L882 139L921 92M743 172L777 92L790 139L852 112L899 190L882 139L935 232M764 201L822 235L822 164L899 190L935 232M777 92L852 112L840 75M707 217L764 201L822 235L899 190M921 92L882 139"/>
+      <path d="M822 66V263M701 164H945" stroke-dasharray="3 6" opacity=".45"/>
+    </g>
+    <g fill="#f5f3eb" stroke="#527463" stroke-width="1.5">
+      <circle cx="707" cy="217" r="4"/><circle cx="743" cy="172" r="6"/><circle cx="764" cy="201" r="3.5"/><circle cx="790" cy="139" r="5"/><circle cx="777" cy="92" r="4"/><circle cx="852" cy="112" r="5"/><circle cx="882" cy="139" r="4"/><circle cx="921" cy="92" r="4"/><circle cx="899" cy="190" r="7"/><circle cx="935" cy="232" r="4"/><circle cx="822" cy="235" r="4"/><circle cx="840" cy="75" r="3"/>
+    </g>
+    <circle cx="822" cy="164" r="13" fill="#24463d"/><circle cx="822" cy="164" r="3" fill="#f5f3eb"/>
+    <circle cx="790" cy="139" r="3" fill="#6f947d"/><circle cx="899" cy="190" r="3" fill="#6f947d"/>
+  </g>
+  <g fill="#38594d" font-family="Arial,Helvetica,sans-serif" font-size="10.5" letter-spacing="1.8">
+    <text x="46" y="307">BIOLOGY × COMPUTATION</text>
+    <text x="954" y="307" text-anchor="end">FIG. 01 — CONNECTIONS</text>
+  </g>
+</svg>
