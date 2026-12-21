@@ -47,6 +47,15 @@ Explore a filterable collection of projects, expandable details, and a cursor-re
 
 <br />
 
+<sub>04 / ACTIVITY</sub>
+
+### Recent Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<br />
+
 ---
 
 <div align="center">
