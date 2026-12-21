@@ -2,8 +2,8 @@ name: Update recent activity
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # every 6 hours
-  workflow_dispatch:         # lets you run it manually from the Actions tab
+    - cron: '0 */6 * * *' # keep your existing schedule
+  workflow_dispatch: # optional: lets you manually trigger a test run
 
 permissions:
   contents: write
@@ -12,6 +12,7 @@ jobs:
   update-readme:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: jamesgeorge007/github-activity-readme@master
-        with:
-          MAX_LINES: 5
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
